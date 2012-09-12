@@ -1,0 +1,1 @@
+Welcome to the railsgirls-jp.github.com wiki!
