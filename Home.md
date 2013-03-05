@@ -1,1 +1,4 @@
-Welcome to the railsgirls-jp.github.com wiki!
+ここはRailsGirls in JapanのWikiです。
+
+- [[Retrospectives]]
+
