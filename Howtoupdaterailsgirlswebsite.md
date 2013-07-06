@@ -5,7 +5,7 @@ shout-outが終わって、railsgirls/railsgirlsにアカウントを追加し�
 
 railsgirls/railsgirls をforkして、
 
-* <your-cityname>.html (新規作成)
+* 都市の名前.html (新規作成)
 * index.html (更新)
 * events.html (更新)
 
