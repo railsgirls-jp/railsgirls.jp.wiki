@@ -13,13 +13,13 @@ railsgirls/railsgirls をforkして、
 * index.html (更新)  
 => http://railsgirls.com/  
   Upcoming Eventsに都市を追加  
-  <!-- /content -->～<!-- /content -->に開催都市情報とリンク先を指定  
+  <!-- /content -->～<!-- /content -->に開催都市情報とリンク先を指定。  
   開催日の昇順となっているので、追加する際に注意する。  
 
 * events.html (更新)  
 => http://railsgirls.com/events  
   Upcoming Eventsに都市を追加  
-  <!-- /content -->～<!-- /content -->に開催都市情報とリンク先を指定  
+  <!-- /content -->～<!-- /content -->に開催都市情報とリンク先を指定。  
   background:url()にて指定する背景画像の用意が必要。  
 
 を更新したものについて、pull requestする。
