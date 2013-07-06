@@ -1,4 +1,5 @@
 ここはRailsGirls in JapanのWikiです。
 
-- [[Retrospectives]]
+- [[HowToOrganize]] ... 日本でRailsGirlsイベントを開催するには
+- [[Retrospectives]] ... 開催ごとのふりかえりのまとめページ
 
