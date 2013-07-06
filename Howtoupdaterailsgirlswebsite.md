@@ -6,6 +6,9 @@ shout-outが終わって、railsgirls/railsgirlsにアカウントを追加し�
 railsgirls/railsgirls をforkして、
 
 * 都市の名前.html (新規作成)
+=> 都市告知ページの作成  
+  tokyo.html等を参考ページを複写すると早い。  
+  style.cssの変更も同時に行う。    
 
 * index.html (更新)
 => http://railsgirls.com/
