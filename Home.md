@@ -3,3 +3,4 @@
 - [[HowToOrganize]] ... 日本でRailsGirlsイベントを開催するには
 - [[Retrospectives]] ... 開催ごとのふりかえりのまとめページ
 
+- [[WorkshopEquipment]] ... 準備物
