@@ -4,3 +4,4 @@
 - [[Retrospectives]] ... 開催ごとのふりかえりのまとめページ
 
 - [[WorkshopEquipment]] ... 準備物
+- [[Troubleshooting]] ... ワークショップ中に起こったトラブルとその解決方法
