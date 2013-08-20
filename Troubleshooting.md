@@ -20,6 +20,40 @@ Node.jsを入れてWindowsを再起動したら出なくなる。Windows8で発�
 
 もうすこし詳細メモ：http://igarashikuniaki.net/diary/20130203.html
 
+#### 技術的な詳細と補足
+Ruby on Rails 3.1以降、Ruby on Railsを実行するためにはサーバ側にJavaScriptを処理する「JavaScript Runtime」と呼ばれるものが必要となりました。
+
+このJavaScript Runtimeには色々なものがあります。代表的なものとして、
+
+* therubyracer（Ruby Gem、https://github.com/cowboyd/therubyracer）
+* therubyrhino（Ruby Gem、https://github.com/cowboyd/therubyrhino）
+* Node.js（C++で書かれたライブラリ、https://nodejs.org/）
+* Apple JavaScriptCore（MacOSXに標準で入っているJavaScript Runtime）
+
+があり、これらのうち、いずれかをインストールする必要があります。このうち、お勧めなのはNode.jsをインストールすることです。therubyracerなどRuby Gemをインストールするという手もありますが、OSライブラリが別途必要でGemのインストールにかなりハマります。このため、インストールが容易なNode.jsのインストールをおすすめしています。
+
+以下、代表的なOSの例です。
+
+* Windowsの場合
+
+Node.jsをインストールしてください。Node.jsのサイトに行ってインストーラーのダウンロードと実行をすればOKです。
+
+  * Windowsの場合について補記
+
+Windowsの場合、標準でインストールされているWindows Scripting HostがJavaScript Runtimeとして動くはずなんですが、動いてくれないという原因がわかっていません。
+
+* Macの場合
+
+何もしなくてOKです。Apple JavaScriptCoreが使われます。
+
+* CentOS/redHat Enterprise Linux/Fedoraの場合
+
+Node.jsをインストールしてください。EPELリポジトリ（https://fedoraproject.org/wiki/EPEL）を追加後、rootユーザで「yum install nodejs」を実行すればOKです。
+
+* Ubuntuの場合
+
+Node.jsをインストールしてください。「sudo apt-get install nodejs」とすればインストールできます。
+
 ### rails s をCtrl+Cで止められないことがある
 
 * 環境：Windows
