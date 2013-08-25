@@ -14,7 +14,7 @@ OS再起動してインストーラを再実行するとインストールでき
 
 scaffold 実行して migration して rails s してブラウザでアクセスすると ExecJS::RuntimeError が発生することがある。（この問題があるので、環境構築後の動作確認はscaffoldしてアクセスするところまでやった方が堅い。）
 
-Node.jsを入れてWindowsを再起動したら出なくなる。Windows8で発生。Ubuntuでも発生することがある。
+Windows8で発生した。Node.jsを入れてWindowsを再起動したら出なくなる。（Windowsでユーザー名に日本語が使われている場合も発生することがある。後述。）Ubuntuでも発生することがある。
 
 スクリーンショット：http://www.flickr.com/photos/igaiga/8441060182/in/photostream
 
@@ -65,6 +65,12 @@ Node.jsをインストールしてください。「sudo apt-get install nodejs�
 * 環境：Windows
 
 コマンドプロンプトの設定をいじれば直るかもだが、UTF-8にするのが難しい。コード側を "XXX".encode("CP932") で対応することもできるが、変換に失敗する場合の例外処理を考慮する必要がある。（全ての環境で発生するわけではない模様）
+
+### ユーザー名が日本語でエラーが出る
+
+* 環境：Windows
+
+現象としては上述のExecJS::RuntimeErrorなどが出る。パス名にマルチバイト文字が入るのが原因で、おそらくこの状態で動作させることはできないと思われる。新しいユーザーを作成するか、VMでLinuxを使うなどを検討するのが良さそう。
 
 # SublimeText2
 
