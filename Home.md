@@ -5,3 +5,4 @@
 
 - [[WorkshopEquipment]] ... 準備物
 - [[Troubleshooting]] ... ワークショップ中に起こったトラブルとその解決方法
+- [[HowManyCoaches]] ... コーチの人数
