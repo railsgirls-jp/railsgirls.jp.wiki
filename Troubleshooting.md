@@ -8,6 +8,75 @@
 
 OS再起動してインストーラを再実行するとインストールできる。
 
+### mac で RailsInstaller でのインストールに失敗した場合
+
+なんらかの理由でRailsInstallerでインストールができなかった場合は、brew+rbenv でインストールする手順がお勧めです。
+
+```
+0. 前準備
+1. brew をinstall(rbenvインストール用と、OpenSSL証明書問題が起きた際にも利用)
+2. rbenv をinstall
+3. rbenvで Ruby を build
+4. (3.)でOpenSSL証明書エラーが出たら対処
+5. rbenvでデフォルトのRubyを設定
+6. gem install rails
+7. rails new と scaffold で動作確認
+
+手順
+0. 前準備
+
+Command line tools をインストール(Mavericsk用コマンド（たぶん）)
+
+$ xcode-select --install
+
+1. brew をinstall(rbenvインストール用と、OpenSSL証明書問題が起きた際にも利用)
+
+http://brew.sh/ の手順。
+
+$ ruby -e "$(curl -fsSL https://raw.github.com/mxcl/homebrew/go)"
+
+2. rbenv をinstall
+
+https://github.com/sstephenson/rbenv の手順。
+
+$ brew update
+$ brew install rbenv ruby-build
+
+https://github.com/sstephenson/rbenv の指示に従い、.bash_profile (や .zshrc や .profile など)にrbenvの設定を追加。
+
+$ echo 'eval "$(rbenv init -)"' >> ~/.bash_profile
+
+3. rbenvで Ruby を build
+
+# list all available versions:
+$ rbenv install -l
+
+# install a Ruby version:
+$ rbenv install 2.0.0-p247
+
+4. (3.)でOpenSSL証明書エラーが出たら対処
+
+http://qiita.com/satococoa/items/bd5a935d79ee728f19f8 とか参照
+
+5. rbenvでデフォルトのRubyを設定
+
+$ rbenv global 2.0.0-p247
+
+6. gem install rails
+
+$ gem i rails
+
+7. rails new と scaffold で動作確認
+
+$ rails new test_app
+$ cd test_app
+$ rails g scaffold books title:string memo:text
+$ bundle exec rake db:migrate
+$ bundle exec rails s
+
+```
+
+
 ### ExecJS::RuntimeError
 
 * 環境：Windows, Ubuntu
