@@ -12,7 +12,7 @@ OS再起動してインストーラを再実行するとインストールでき
 
 なんらかの理由でRailsInstallerでインストールができなかった場合は、brew+rbenv でインストールする手順がお勧めです。
 
-```
+```text
 0. 前準備
 1. brew をinstall(rbenvインストール用と、OpenSSL証明書問題が起きた際にも利用)
 2. rbenv をinstall
