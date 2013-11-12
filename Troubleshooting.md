@@ -8,7 +8,7 @@
 
 OS再起動してインストーラを再実行するとインストールできる。
 
-### mac で RailsInstaller でのインストールに失敗した場合
+### Mac で RailsInstaller でのインストールに失敗した場合
 
 なんらかの理由でRailsInstallerでインストールができなかった場合は、brew+rbenv でインストールする手順がお勧めです。
 
