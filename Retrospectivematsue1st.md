@@ -2,19 +2,9 @@
 
 * 削除予定のトピックス
 
-### 会場運営
+### 会場について
 
-- [[会場飾り付け]] 
-- [[ノベルティ]] 
-- [[備品]]
-- [[おやつと飲み物]] 
-- [[お弁当]] 
-- [[アフターパーティ]] 
-
-### スポンサー
-
-- [[スポンサー募集]] 
-- [[スポンサーへの報告]] 
+* 削除予定のトピックス
 
 ### 設備について
 
@@ -82,3 +72,19 @@
 * 2013/11/25 現在、RailsInstaller が [Marvericks に非対応](https://github.com/railsinstaller/railsinstaller-nix/issues/22)
   * matsue-team では [Troubleshooting](https://github.com/railsgirls-jp/railsgirls-jp.github.com/wiki/Troubleshooting#mac-%E3%81%A7-railsinstaller-%E3%81%A7%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%AB%E5%A4%B1%E6%95%97%E3%81%97%E3%81%9F%E5%A0%B4%E5%90%88)に追記して対応
   * RailsInstaller の対応が間に合わなければ同様としてもらえれば
+
+＜運営に関する情報＞
+
+### 会場運営
+
+- [[会場飾り付け]] 
+- [[ノベルティ]] 
+- [[備品]]
+- [[おやつと飲み物]] 
+- [[お弁当]] 
+- [[アフターパーティ]] 
+
+### スポンサー
+
+- [[スポンサー募集]] 
+- [[スポンサーへの報告]] 
