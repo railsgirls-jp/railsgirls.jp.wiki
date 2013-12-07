@@ -45,6 +45,8 @@ $ brew install rbenv ruby-build
 https://github.com/sstephenson/rbenv の指示に従い、.bash_profile (や .zshrc や .profile など)にrbenvの設定を追加。
 
 $ echo 'eval "$(rbenv init -)"' >> ~/.bash_profile
+$ echo 'export PATH="$HOME/.rbenv/shims:$PATH"' >> ~/.bash_profile
+$ source ~/.bash_profile
 
 3. rbenvで Ruby を build
 
@@ -52,7 +54,7 @@ $ echo 'eval "$(rbenv init -)"' >> ~/.bash_profile
 $ rbenv install -l
 
 # install a Ruby version:
-$ rbenv install 2.0.0-p247
+$ rbenv install 2.0.0-p353
 
 4. (3.)でOpenSSL証明書エラーが出たら対処
 
@@ -60,7 +62,7 @@ http://qiita.com/satococoa/items/bd5a935d79ee728f19f8 とか参照
 
 5. rbenvでデフォルトのRubyを設定
 
-$ rbenv global 2.0.0-p247
+$ rbenv global 2.0.0-p353
 
 6. gem install rails
 
