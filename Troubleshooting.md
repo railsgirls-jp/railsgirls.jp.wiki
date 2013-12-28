@@ -54,7 +54,7 @@ $ source ~/.bash_profile
 $ rbenv install -l
 
 # install a Ruby version:
-$ rbenv install 2.0.0-p353
+$ rbenv install 2.1.0
 
 4. (3.)でOpenSSL証明書エラーが出たら対処
 
@@ -62,7 +62,7 @@ http://qiita.com/satococoa/items/bd5a935d79ee728f19f8 とか参照
 
 5. rbenvでデフォルトのRubyを設定
 
-$ rbenv global 2.0.0-p353
+$ rbenv global 2.1.0
 
 6. gem install rails
 
