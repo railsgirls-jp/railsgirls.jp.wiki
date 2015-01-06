@@ -54,7 +54,7 @@ Windowsの場合、標準でインストールされているWindows Scripting H
 
 * CentOS/redHat Enterprise Linux/Fedoraの場合
 
-Node.jsをインストールしてください。EPELリポジトリ（https://fedoraproject.org/wiki/EPEL）を追加後、rootユーザで「yum install nodejs」を実行すればOKです。
+Node.jsをインストールしてください。[EPELリポジトリ](https://fedoraproject.org/wiki/EPEL)を追加後、rootユーザで「yum install nodejs」を実行すればOKです。
 
 * Ubuntuの場合
 
