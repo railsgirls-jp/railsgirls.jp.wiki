@@ -77,7 +77,7 @@
 # Try
 
 * 開発環境
- * VirtualBoxで環境を統一しませんか？（ミラクルLinux押田）
+ * VirtualBox等で環境を仮想化する（ミラクルLinux押田）
  * Nitrous.ioの年間スポンサー契約で使用する 
  * Cloud9を使用する 
 * コーチ
