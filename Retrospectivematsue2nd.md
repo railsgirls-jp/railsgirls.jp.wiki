@@ -95,7 +95,5 @@
  * 参加者の感想をもっと聞く
  * 飲み物の紙コップには名前を書く
 * 次回開催
- * RailsGirlsIzumoを開催しよう
-  * オーガナイザー：竹田さん
- * RailsGirlsMatsue3rdを開催しよう
-  * オーガナイザー：古澤さん
+ * RailsGirlsIzumoを開催しよう⇒オーガナイザー：竹田さん
+ * RailsGirlsMatsue3rdを開催しよう⇒オーガナイザー：古澤さん
