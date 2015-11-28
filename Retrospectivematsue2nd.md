@@ -9,7 +9,9 @@
  * スポンサー協賛へのお願い資料が好評だった
  * 民間のみの力でできた(1st時は県に会場費を提供していただいた）
  * 2ndからの新規スポンサー5社
-* 参加者がたのしそうだった
+* 参加者
+ * 楽しそうだった
+ * 事後アンケートの結果、ほとんどが「非常に満足」だった https://docs.google.com/spreadsheets/d/1qaltumc7rMjsope3M0Wsa6tPzV26-pBKHFenV0rBCwI/edit?usp=sharing
 * 開催タイミング
  * RWCの後の開催がよかった
  * 各都市のオーガナイザーが集まれた
