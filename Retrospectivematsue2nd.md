@@ -15,7 +15,7 @@
 * 参加者
  * 楽しそうだった
  * 参加者の半分が学生さんだった 
- * 事後アンケートの結果、ほとんどが「非常に満足」だった https://docs.google.com/spreadsheets/d/1qaltumc7rMjsope3M0Wsa6tPzV26-pBKHFenV0rBCwI/edit?usp=sharing
+ * 事後アンケートの結果、ほとんどが「非常に満足」だった 
  * ２０名以上の参加申し込みがあった
 * 開催タイミング
  * RWCの後の開催がよかった
