@@ -12,7 +12,7 @@ OS再起動してインストーラを再実行するとインストールでき
 
 なんらかの理由でRailsInstallerでインストールができなかった場合は、brew+rbenv でインストールする手順がお勧めです。
 
-http://railsgirls.jp/install/ の「ステップ 3-B」に手順が載っています。
+http://railsgirls.jp/install の「ステップ 3-B」に手順が載っています。
 
 ### ExecJS::RuntimeError
 
@@ -33,7 +33,7 @@ Ruby on Rails 3.1以降、Ruby on Railsを実行するためにはサーバ側�
 
 * therubyracer（Ruby Gem、https://github.com/cowboyd/therubyracer）
 * therubyrhino（Ruby Gem、https://github.com/cowboyd/therubyrhino）
-* Node.js（C++で書かれたライブラリ、https://nodejs.org/）
+* Node.js（C++で書かれたライブラリ、https://nodejs.org）
 * Apple JavaScriptCore（MacOSXに標準で入っているJavaScript Runtime）
 
 があり、これらのうち、いずれかをインストールする必要があります。このうち、お勧めなのはNode.jsをインストールすることです。therubyracerなどRuby Gemをインストールするという手もありますが、OSライブラリが別途必要でGemのインストールにかなりハマります。このため、インストールが容易なNode.jsのインストールをおすすめしています。
